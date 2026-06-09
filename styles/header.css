@@ -1,0 +1,36 @@
+header {
+  display: flex;
+  width: 100%;
+  padding-inline: 2%;
+  padding-top: 2%;
+  padding-bottom: 1%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  text-align: center;
+  justify-self: flex-start;
+  color:rgb(0, 0, 0);
+  font-family: sans-serif;
+}
+
+.navigation_position {
+  justify-self: flex-end;
+  align-self: center;
+}
+
+@media only screen and (max-width: 1080px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+  h1 {
+    text-align: center;
+    align-self: center;
+  }
+  .navigation_position {
+    text-align: center;
+    align-self: center;
+  }
+}

@@ -1,0 +1,11 @@
+.admin_section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.admin_subtitle {
+    text-align: center;
+    font-size: 2em;
+    margin-top: 1%;
+}

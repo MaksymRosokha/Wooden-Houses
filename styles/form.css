@@ -1,0 +1,80 @@
+.form_container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.form {
+  width: 50%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(255, 193, 149);
+  min-width: 300px;
+  min-height: 500px;
+  border-radius: 15px;
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0);
+  padding: 2%;
+}
+
+.form_auto_height {
+  min-height: 300px;
+}
+
+.form_input_section {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding-left: 10%;
+  padding-right: 10%;
+}
+.form_label {
+  font-size: 1.5em;
+  margin-right: 2%;
+  width: 33%;
+  color: rgb(76, 30, 0);
+  font-family: sans-serif;
+}
+.form_input {
+  background-color: rgba(255, 255, 255, 0.449);
+  border: 0 solid;
+  font-size: 1.5em;
+  width: 67%;
+  border-radius: 10px;
+  padding: 5px;
+  justify-self: flex-end;
+  font-family: sans-serif;
+}
+.form_button {
+  background-color: rgb(255, 149, 0);
+  border-radius: 10px;
+  min-width: 200px;
+  min-height: 40px;
+  border: 0 solid;
+  font-size: 1.5em;
+  font-weight: 600;
+  color: rgb(141, 56, 0);
+  font-family: sans-serif;
+}
+.form_button:hover {
+  cursor: pointer;
+  background-color: rgb(255, 169, 47);
+  border: 1px solid rgb(255, 149, 0);
+}
+
+@media only screen and (max-width: 800px) {
+  .form {
+    min-height: 400px;
+  }
+  .form_input_section {
+    flex-direction: column;
+  }
+  .form_label {
+    width: 100%;
+  }
+  .form_input {
+    width: 100%;
+  }
+}

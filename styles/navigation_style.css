@@ -1,0 +1,56 @@
+.navigation_list {
+  display: flex;
+  flex-direction: row;
+  padding-inline-start: 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.navigation_link {
+  text-transform: uppercase;
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-size: 1.2em;
+  font-family: sans-serif;
+  margin-left: 1vw;
+  margin-right: 1vw;
+  transition: color 0.3s;
+}
+
+.navigation_link:link {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+}
+.navigation_link:visited {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+}
+.navigation_link:hover {
+  text-decoration: none;
+  color: rgb(255, 156, 34);
+}
+.navigation_link:active {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+}
+
+.navigation_list_item {
+  list-style-type: none;
+}
+
+@media only screen and (max-width: 1080px) {
+  .navigation_list_item {
+    margin-left: 2%;
+    margin-right: 2%;
+    padding: 1%;
+  }
+  .navigation_list {
+      margin-top: 20px;
+  }
+}
+
+@media only screen and (max-width: 700px) {
+  .navigation_list_item {
+    padding: 2%;
+  }
+}
